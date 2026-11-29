@@ -1,0 +1,14 @@
+node_modules/
+dist/
+data/
+media/
+*.log
+*.db
+*.sqlite*
+.env
+.env.*
+!.env.example
+*.bak*
+*.pem
+*.key
+.atl/
